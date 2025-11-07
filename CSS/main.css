@@ -1,5 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+}
+
+#card-container{
+    display: flex;
+    justify-content: space-around;
+    background-color:#9AD4D6;
+
+}
+.card{
+    width: 420px;
+    display: flex;
+    background-color: rgb(206, 127, 255);
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin: 10px;
+    border-radius: 20px;
+    font-family: "Lora", serif;
+    font-size: 20px;
+}
+.card img{
+    width: 350px;
+    height: 300px;
+}
+
+.card button{
+    width: 350px;
 }
